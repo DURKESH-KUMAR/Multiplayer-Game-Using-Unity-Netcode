@@ -1,53 +1,29 @@
-# Multiplayer Game Using Unity Netcode
+# Multiplayer Game (Unity Netcode)
 
-A **multiplayer game demo built with Unity** using **Unity’s Netcode for GameObjects** networking framework. This project demonstrates a simple multiplayer setup where multiple clients can connect, spawn players, and interact over a network.
+> A Windows build of a multiplayer game made with Unity's Netcode for GameObjects.
 
-> 🕹️ Built with Unity and Unity Netcode — perfect for learning basics of multiplayer game development in Unity.
+This repository contains the playable build only, not the Unity project. The build includes the Netcode for GameObjects, Unity Transport and Unity Relay libraries.
 
-## 📌 Key Features
+## Files
 
-- ✔️ Multiplayer support with **Unity Netcode for GameObjects**
-- ✔️ Host / Client connection setup
-- ✔️ Player spawning and synchronization across network
-- ✔️ Basic movement replication
-- ✔️ NetworkManager integration for managing sessions
+- `transformer.exe` - starts the game
+- `transformer_Data/` - game data and libraries
+- `MonoBleedingEdge/`, `D3D12/`, `UnityPlayer.dll`, `UnityCrashHandler64.exe` - Unity runtime files
 
-## 📦 Project Structure
-
-```
-Multiplayer‑Game‑Using‑Unity‑Netcode/
-├── Assets/
-├── ProjectSettings/
-├── README.md
-└── .gitignore
-```
-
-## 🚀 Getting Started
-
-### 🧰 Prerequisites
-
-- Unity Editor (2021.3 LTS or newer recommended)
-- Unity Netcode for GameObjects
-- Unity Transport
-
-### 📥 Clone the Repository
+## Getting started
 
 ```bash
 git clone https://github.com/DURKESH-KUMAR/Multiplayer-Game-Using-Unity-Netcode.git
 cd Multiplayer-Game-Using-Unity-Netcode
 ```
 
-## 🕹️ How to Play
+1. On Windows, run `transformer.exe`. Keep all the files together in one folder.
+2. To test multiplayer, start a second copy or run the game on another PC, then host on one and join from the other.
 
-1. Open the project in Unity Hub
-2. Load the main scene
-3. Press Play and start Host or Client
-4. Run multiple instances/builds to test multiplayer
+## License
 
-## 📜 License
+Released under the MIT License.
 
-MIT License
+## Author
 
----
-
-Developed by **Durkesh Kumar S**
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
